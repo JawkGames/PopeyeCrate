@@ -1,0 +1,2 @@
+# Popeye Crate
+Original 3D cargo pushing warehouse puzzle. Move one crate at a time onto marked loading slots; use tactical movement, undo and optional spinach pull assistance to recover difficult positions. 30 original reverse-generated, verified-solvable warehouses with six themed docks, increasingly complex crate counts and warehouse obstacles. Move allowance, stars, wardrobe, daily rewards, rewarded extra move continues. Shared sailor character, original 3D crates, pallets, loading docks, floor markings and scenery.
