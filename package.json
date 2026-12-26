@@ -1,12 +1,13 @@
 {
   "name": "popeye-crate",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "esbuild src/main.js --bundle --minify --format=iife --target=es2020 --outfile=web/main.js",
     "test": "node --test tools/*.test.mjs",
     "check": "node tools/smoke.mjs",
+    "check:portrait": "node tools/portrait-check.mjs",
     "cap:sync": "npm run build && cap sync"
   },
   "dependencies": {
