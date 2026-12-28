@@ -4,6 +4,7 @@ android {
     namespace = "com.jawk.popeyecrate"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
+        ndk { debugSymbolLevel 'FULL' }
         applicationId "com.jawk.popeyecrate"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
